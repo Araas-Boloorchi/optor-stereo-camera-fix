@@ -1,8 +1,10 @@
-# Optor VI Stereo Camera SDK
+# Optor VI Stereo Camera SDK Fix
 
-A working C++ SDK for the Optor VI Stereo Camera sensor, providing access to synchronized stereo image feeds and IMU data. This SDK communicates directly with the Optor hardware via USB using the Cypress FX2 interface and reads IMU data over a serial UART connection.
+A working C++ SDK for the Optor VI Stereo Camera sensor. 
 
-This project is based on the [official Optor VI Sensor SDK](https://github.com/optor-vis/optor_vi-stereo-v1) with critical bug fixes for cross-platform configuration file parsing and camera initialization.
+The [official Optor VI Sensor SDK repository](https://github.com/optor-vis/optor_vi-stereo-v1) does not work out of the box due to critical bugs in device enumeration and configuration parsing. I just wanted to get my Optor stereo camera running on my machine, so I fixed the SDK and wrote this implementation.
+
+This SDK provides access to synchronized stereo image feeds and IMU data. It communicates directly with the Optor hardware via USB using the Cypress FX2 interface and reads IMU data over a serial UART connection.
 
 ---
 
